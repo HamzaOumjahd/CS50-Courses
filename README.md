@@ -35,7 +35,7 @@ A one player game built in Scratch featuring:
 - Bot AI with difficulty levels (Easy / Medium / Hard)
 - Retrowave-style backdrop per difficulty
 - [Link to Download My Scratch Game]
-(https://github.com/HamzaOumjahd/CS50-Introfuction-to-Computer-Science/raw/main/CS50%20introduction%20to%20Computer%20Science/The%20Greatest%20Tennis%20Game%20That%27s%20Ever%20Lived..sb3)
+(https://github.com/HamzaOumjahd/CS50-Introduction-to-Computer-Science/raw/main/CS50%20introduction%20to%20Computer%20Science/The%20Greatest%20Tennis%20Game%20That%27s%20Ever%20Lived..sb3)
 
 
 
